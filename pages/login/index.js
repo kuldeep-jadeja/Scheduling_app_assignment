@@ -89,6 +89,13 @@ export default function LoginPage() {
                         />
                     </div>
 
+                    <div className={styles.registerLink}>
+                        Don't have an account?
+                        <a href="/register" className={styles.link}>
+                        Register
+                        </a>
+                    </div>
+
                     {error && (
                         <p className={styles.error}>
                             {error}

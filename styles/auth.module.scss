@@ -38,6 +38,23 @@
     }
 }
 
+.registerLink {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    font-size: 14px;
+
+    .link {
+        color: #0070f3;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
 .submitButton {
     width: 100%;
     padding: 12px;
